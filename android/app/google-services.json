@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690758361493",
+    "project_id": "khazna-app-de646",
+    "storage_bucket": "khazna-app-de646.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690758361493:android:c45d0d4e3bbcb37d13169c",
+        "android_client_info": {
+          "package_name": "com.example.khazna"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD59nvPQpq7TxzDvz0iTtjlwxuJlZdkW6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
